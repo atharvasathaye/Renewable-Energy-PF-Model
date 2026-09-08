@@ -1,5 +1,8 @@
 # Renewable Energy Project Finance Model
 
+> [!NOTE]
+> 🚧 This project is under active development. Core features (Excel model, Monte Carlo simulation) are not yet implemented.
+
 A financial model for utility-scale renewable energy assets (100MW Solar), combining Excel cash flow modeling with a Python data ingestion and stochastic analysis layer.
 
 ## Overview
